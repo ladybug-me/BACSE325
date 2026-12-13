@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Profile practice — replace this title</title>
+  <!-- Add viewport and description metadata here. -->
+  <script src="feedback.js" defer></script>
+</head>
+<body>
+  <!-- Build your header, main content, and footer here.
+       Use the IDs named in the exercise. Keep the feedback aside outside
+       your contact form. The script prevents a valid demo submission
+       from navigating away; no message is sent or saved. -->
+
+  <aside aria-label="Build feedback">
+    <h2>Build feedback</h2>
+    <p>Save and reload before checking. These are limited structural checks;
+       inspect your content and run the exercise tests too.</p>
+    <button type="button" data-build-check="document">Check document</button>
+    <button type="button" data-build-check="lists">Check lists</button>
+    <button type="button" data-build-check="education">Check education</button>
+    <button type="button" data-build-check="images">Check images</button>
+    <button type="button" data-build-check="form">Check form structure</button>
+    <p id="feedback" role="status" aria-live="polite" aria-atomic="true">No checks yet.</p>
+    <p id="waiting-count">Waiting: 0</p>
+    <button id="next-feedback" type="button" disabled>Next feedback</button>
+  </aside>
+</body>
+</html>
