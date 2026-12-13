@@ -22,6 +22,15 @@
         .section-content {
           @apply px-4;
         }
+        .list {
+          @apply flex flex-col justify-center gap-1;
+        }
+        .list-heading {
+          @apply text-xl;
+        }
+        .list-content {
+          @apply px-4;
+        }
       }
   </style>
   <script src="feedback.js" defer></script>
@@ -38,7 +47,8 @@
         <h2 id="subtext" class="text-center opacity-60">Software Engineer and Opensource Contributer</h2>
       </div>
     </header>
-    <main class="flex flex-col justify-center">
+    <main class="flex flex-col justify-center gap-10">
+
       <section class="section">
         <h3 id="intro-header" class="section-heading">Introduction</h3>
         <div class="section-content">
@@ -50,9 +60,85 @@
             I am a linux enthusiast and an open source contributer.
             I love opening up my machine and tinkering with it.
           </p>
-
         </div>
       </section>
+
+      <section id="hobbies" class="section">
+        <h3 id="hobbies-header" class="section-heading">Hobbies</h3> 
+        <ul class="section-content list-disc">
+          <li>
+            <div class="list">
+              <h4 class="list-heading">Ricing</h4>
+              <p class="list-content">Customizing my Arch linux installation to look cool</p>
+            </div>
+          </li>
+          <li>
+            <div class="list">
+              <h4 class="list-heading">Music</h4>
+              <p class="list-content">Playing Tabla musical instrument with classical music.</p>
+            </div>
+          </li>
+          <li>
+            <div class="list">
+              <h4 class="list-heading">GitHub</h4>
+              <p class="list-content">Maintaining Opensource projects and contributing to others.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section id=goals class="section">
+        <h3 id="goals-header" class="section-heading">Goals</h3>
+        <ol class="section-content list-decimal">
+          <li>
+            <div class="list">
+              <h4 class="list-heading">Web Developer</h4>
+              <p class="list-content">To learn web development and make awesome websites</p>
+            </div>
+          </li>
+          <li>
+            <div class="list">
+              <h4 class="list-heading">Ethical Hacker</h4>
+              <p class="list-content">To learn cybersecurity and do cool stuff</p>
+            </div>
+          </li>
+          <li>
+            <div class="list">
+              <h4 class="list-heading">Music Knowledge</h4>
+              <p class="list-content">To learn more about classical music and become a perfectionist in Tabla</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section id="terms" class="section">
+        <h3 id="terms-header" class="section-heading">Terms</h3>
+        <div class="section-content">
+          <dl>
+            <div class="list">
+              <dt class="list-heading">Tag</dt>
+              <dd class="list-content">A keyword that is used to mark a start or end of a block</dd>
+            </div>
+          </dl>
+        </div>
+        <div class="section-content">
+          <dl>
+            <div class="list">
+              <dt class="list-heading">Attribute</dt>
+              <dd class="list-content">A property of a tag to provide additional information about the tag</dd>
+            </div>
+          </dl>
+        </div>
+        <div class="section-content">
+          <dl>
+            <div class="list">
+              <dt class="list-heading">Element</dt>
+              <dd class="list-content">A tag and its content together to make up a complete block</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
     </main>
     <aside aria-label="Build feedback">
       <section class="section">
