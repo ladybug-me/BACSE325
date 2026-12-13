@@ -2,28 +2,75 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>Profile practice — replace this title</title>
-  <!-- Add viewport and description metadata here. -->
+  <title>Rajveer Singh</title>
+  <meta name="description" content="Profile Page">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style type="text/tailwindcss">
+      @theme inline {
+        --color-background: #171717;
+        --color-foreground: #ffffff;
+      }
+
+      @layer base{
+        .section {
+          @apply flex flex-col justify-center gap-3;
+        }
+        .section-heading{
+          @apply text-2xl;
+        }
+        .section-content {
+          @apply px-4;
+        }
+      }
+  </style>
   <script src="feedback.js" defer></script>
 </head>
-<body>
+<body class="flex flex-col justify-center items-center bg-background text-foreground m-10">
   <!-- Build your header, main content, and footer here.
-       Use the IDs named in the exercise. Keep the feedback aside outside
-       your contact form. The script prevents a valid demo submission
-       from navigating away; no message is sent or saved. -->
+  Use the IDs named in the exercise. Keep the feedback aside outside
+  your contact form. The script prevents a valid demo submission
+  from navigating away; no message is sent or saved. -->
+  <div class="flex flex-col gap-10 justify-center max-w-3xl">
+    <header>
+      <div class="flex flex-col justify-center items-center gap-2">
+        <h1 id="name" class="text-4xl">Rajveer Singh</h1>
+        <h2 id="subtext" class="text-center opacity-60">Software Engineer and Opensource Contributer</h2>
+      </div>
+    </header>
+    <main class="flex flex-col justify-center">
+      <section class="section">
+        <h3 id="intro-header" class="section-heading">Introduction</h3>
+        <div class="section-content">
+          <p  id="intro" class="">
+            Hello!<br/>
+            I am a 20yr old CSE student.
+            I have a passion for building scalable and efficient software solutions.
+            I love to learn new things and explore new technologies.
+            I am a linux enthusiast and an open source contributer.
+            I love opening up my machine and tinkering with it.
+          </p>
 
-  <aside aria-label="Build feedback">
-    <h2>Build feedback</h2>
-    <p>Save and reload before checking. These are limited structural checks;
-       inspect your content and run the exercise tests too.</p>
-    <button type="button" data-build-check="document">Check document</button>
-    <button type="button" data-build-check="lists">Check lists</button>
-    <button type="button" data-build-check="education">Check education</button>
-    <button type="button" data-build-check="images">Check images</button>
-    <button type="button" data-build-check="form">Check form structure</button>
-    <p id="feedback" role="status" aria-live="polite" aria-atomic="true">No checks yet.</p>
-    <p id="waiting-count">Waiting: 0</p>
-    <button id="next-feedback" type="button" disabled>Next feedback</button>
-  </aside>
+        </div>
+      </section>
+    </main>
+    <aside aria-label="Build feedback">
+      <section class="section">
+        <h2 class="section-heading">Build feedback</h2>
+        <div class="section-content">
+          <p>Save and reload before checking. These are limited structural checks;
+            inspect your content and run the exercise tests too.</p>
+          <button type="button" data-build-check="document">Check document</button>
+          <button type="button" data-build-check="lists">Check lists</button>
+          <button type="button" data-build-check="education">Check education</button>
+          <button type="button" data-build-check="images">Check images</button>
+          <button type="button" data-build-check="form">Check form structure</button>
+          <p id="feedback" role="status" aria-live="polite" aria-atomic="true">No checks yet.</p>
+          <p id="waiting-count">Waiting: 0</p>
+          <button id="next-feedback" type="button" disabled>Next feedback</button>
+        </div>
+      </section>
+    </aside>
+  </div>
 </body>
 </html>
