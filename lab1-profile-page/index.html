@@ -31,6 +31,15 @@
         .list-content {
           @apply px-4;
         }
+        table {
+          @apply w-full;
+        }
+        th,td {
+          @apply p-2 border;
+        }
+        tr {
+          @apply text-center;
+        }
       }
   </style>
   <script src="feedback.js" defer></script>
@@ -138,6 +147,34 @@
           </dl>
         </div>
       </section>
+
+      <section id="education" class="section">
+        <h3 id="education-header" class="section-heading">Table</h3>
+        <div class="section-content">
+          <table>
+            <caption class="">Education</caption>
+            <thead>
+              <tr>
+                <th scope="col">Qualification</th>
+                <th scope="col">Institution</th>
+                <th scope="col">Year</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>BTech</td>
+                <td>VIT</td>
+                <td>2029</td>
+              </tr>
+              <tr>
+                <td>12th grade</td>
+                <td>KV</td>
+                <td>2024</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        </section>
 
     </main>
     <aside aria-label="Build feedback">
