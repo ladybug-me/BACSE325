@@ -20,7 +20,7 @@
           @apply text-2xl;
         }
         .section-content {
-          @apply px-4;
+          @apply flex flex-col justify-center gap-2 px-4;
         }
         .list {
           @apply flex flex-col justify-center gap-1;
@@ -31,6 +31,12 @@
         .list-content {
           @apply px-4;
         }
+        .gallery-item-heading {
+          @apply flex flex-row items-center gap-3;
+        }
+        .gallery-item-content {
+          @apply flex flex-row gap-3;
+        }
         table {
           @apply w-full;
         }
@@ -39,6 +45,9 @@
         }
         tr {
           @apply text-center;
+        }
+        #avatar{
+          @apply rounded-3xl;
         }
       }
   </style>
@@ -52,6 +61,7 @@
   <div class="flex flex-col gap-10 justify-center max-w-3xl">
     <header>
       <div class="flex flex-col justify-center items-center gap-2">
+        <img id="avatar" src="images/avatar.png" alt="avatar" width="100" height="100">
         <h1 id="name" class="text-4xl">Rajveer Singh</h1>
         <h2 id="subtext" class="text-center opacity-60">Software Engineer and Opensource Contributer</h2>
       </div>
@@ -176,7 +186,65 @@
         </div>
         </section>
 
+        <section id="gallery" class="section">
+          <h3 id="gallery-header"class="section-heading">Gallery</h3>
+          <ul class="section-content list-disc">
+            <li>
+              <div class="list">
+                <div class="gallery-item-heading">
+                  <h4 class="list-heading">Caelestia KDE</h4>
+                  <img src="images/caelestia/animatedlogo.svg" alt="caelestia logo" width="50" height="50">
+                </div>
+                <div class="gallery-item-content list-content">
+                  <figure>
+                    <img src="images/caelestia/shots/autumn.png" alt="homescreen" width="300" height="300">
+                    <figcaption>Homescreen</figcaption>
+                  </figure>
+                  <figure>
+                    <img src="images/caelestia/shots/lockscreen.png" alt="lockscreen" width="300" height="300">
+                    <figcaption>Lockscreen</figcaption>
+                  </figure>
+                  <figure>
+                    <img src="images/caelestia/shots/shell.png" alt="shell" width="300" height="300">
+                    <figcaption>Shell</figcaption>
+                  </figure>
+                </div>
+              </div>
+            </li>
+            <li>
+              <div class="list">
+                <div class="gallery-item-heading">
+                  <h4 class="list-heading">Solar Panel Defects</h4>
+                  <img src="images/spd/spd.png" alt="Solar Panel Defects logo" width="50" height="50">
+                </div>
+                <div class="gallery-item-content list-content">
+                  <figure>
+                    <img src="images/spd/dusty.png" alt="dusty panel" width="300" height="236">
+                    <figcaption>Dusty Panel</figcaption>
+                  </figure>
+                  <figure>
+                    <img src="images/spd/clean.png" alt="panel" width="300" height="236">
+                    <figcaption>Clean Panel</figcaption>
+                  </figure>
+                  <figure>
+                    <img src="images/spd/thermal.png" alt="thermal hotspot" width="300" height="236">
+                    <figcaption>Hotspots on Panel</figcaption>
+                  </figure>
+                  <figure>
+                    <img src="images/spd/crack.png" alt="cracked panel" width="300" height="236">
+                    <figcaption>Cracked Panel</figcaption>
+                  </figure>
+                  <figure>
+                    <img src="images/spd/birddrop.png" alt="bird drop" width="300" height="236">
+                    <figcaption>Bird drops on Panel</figcaption>
+                  </figure>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </section>
     </main>
+
     <aside aria-label="Build feedback">
       <section class="section">
         <h2 class="section-heading">Build feedback</h2>
