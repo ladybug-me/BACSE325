@@ -49,6 +49,21 @@
         #avatar{
           @apply rounded-3xl;
         }
+        .form-label {
+          @apply font-mono;
+        }
+        .form-input {
+          @apply border;
+        }
+        .form-item {
+          @apply flex flex-row gap-3;
+        }
+        .form-select {
+          @apply flex flex-row gap-3;
+        }
+        .form-textarea {
+          @apply border
+        }
       }
   </style>
   <script src="feedback.js" defer></script>
@@ -242,6 +257,52 @@
               </div>
             </li>
           </ul>
+        </section>
+        
+        <section id="contact-form" class="section">
+          <h3 id="contact-form-header" class="section-heading">Contact Form</h3>
+          <form class="section-content">
+            <div class="form-item">
+              <label class="form-label" class="form-label"class="form-label" for="name">Name</label>
+              <input class="form-input"  id="name" name="name" required>
+            </div>
+            <div class="form-item">
+              <label class="form-label" for="email">Email</label>
+              <input class="form-input"  id="email" name="email" type="email" required>
+            </div>
+            <fieldset class="form-item">
+              <legend class="form-label">Reason for contact</legend>
+              <div class="form-select">
+                <label class="form-label" for="project">Project</label>
+                <input class="form-input"  type="radio" id="project" name="reason" value="project">
+              </div>
+              <div class="form-select">
+                <label class="form-label" for="questions">Questions</label>
+                <input class="form-input"  type="radio" id="questions" name="reason" value="questions">
+              </div>
+            </fieldset>
+            <fieldset class="form-item">
+              <legend class="form-label">Topics of interest</legend>
+              <div class="form-select">
+                <label class="form-label" for="html">HTML</label>
+                <input class="form-input"  id="html" name="interest" value="html" type="checkbox">
+              </div>
+              <div class="form-select">
+                <label class="form-label" for="design">Design</label>
+                <input class="form-input"  id="design" name="interest" value="design" type="checkbox">
+              </div>
+            </fieldset>
+            <div class="form-item">
+              <label class="form-label" for="message">Message</label>
+              <textarea class="form-textarea"
+                id="message"
+                name="message"
+                minlength="10"
+                required
+              ></textarea>
+            </div>
+            <button type="submit">Submit</button>
+          </form>
         </section>
     </main>
 
