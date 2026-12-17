@@ -4,6 +4,6 @@
 
 ## Directory Structure
 
-| Lab | Project |
+| Lab | Project | Live Link |
 | --- | --- |
-| 1 | [Profile Page](/Lab1/) |
+| 1 | [Profile Page](/Lab1/) | [profile-page](https://ladybug-me.github.io/Lab1)
