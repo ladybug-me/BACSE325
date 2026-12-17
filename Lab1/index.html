@@ -13,14 +13,29 @@
       }
 
       @layer base{
+        .bg-imgs {
+          @apply absolute inset-x-0 top-0 flex flex-col z-[-1];
+        }
+        .bg-img {
+          @apply opacity-60 w-full h-screen object-cover;
+        }
+        .bg-text {
+          @apply absolute z-10 top-1/2 right-8 -translate-y-1/2 pointer-events-none select-none [writing-mode:vertical-rl] rotate-180;
+        }
+        .ladybug {
+          @apply whitespace-nowrap text-8xl font-bold font-mono opacity-40;
+        }
         .section {
           @apply flex flex-col justify-center gap-3;
         }
         .section-heading{
-          @apply text-2xl;
+          @apply text-4xl font-bold font-mono;
         }
         .section-content {
-          @apply flex flex-col justify-center gap-2 px-4;
+          @apply flex flex-col justify-center gap-2 px-4 rounded-xl bg-[#161623] leading-loose py-2;
+        }
+        .list-top {
+          @apply px-8;
         }
         .list {
           @apply flex flex-col justify-center gap-1;
@@ -69,10 +84,15 @@
   <script src="feedback.js" defer></script>
 </head>
 <body class="flex flex-col justify-center items-center bg-background text-foreground m-10">
-  <!-- Build your header, main content, and footer here.
-  Use the IDs named in the exercise. Keep the feedback aside outside
-  your contact form. The script prevents a valid demo submission
-  from navigating away; no message is sent or saved. -->
+  <div class="bg-imgs">
+    <div class="relative h-screen">
+      <div class="bg-text ladybug" aria-hidden="true">ladybug-me</div>
+      <img src="images/background/night.png" alt="background" width="100%" height="100%" class="bg-img"/>
+    </div>
+    <img src="images/background/moon.png" alt="background" width="100%" height="100%" class="bg-img"/>
+    <img src="images/background/mountain.png" alt="background" width="100%" height="100%" class="bg-img"/>
+    <img src="images/background/forest.png" alt="background" width="100%" height="100%" class="bg-img"/>
+  </div>
   <div class="flex flex-col gap-10 justify-center max-w-3xl">
     <header>
       <div class="flex flex-col justify-center items-center gap-2">
@@ -83,7 +103,7 @@
     </header>
     <main class="flex flex-col justify-center gap-10">
 
-      <section class="section">
+      <section class="section mr-32">
         <h3 id="intro-header" class="section-heading">Introduction</h3>
         <div class="section-content">
           <p  id="intro" class="">
@@ -99,11 +119,11 @@
 
       <section id="hobbies" class="section">
         <h3 id="hobbies-header" class="section-heading">Hobbies</h3> 
-        <ul class="section-content list-disc">
+        <ul class="section-content list-disc list-top">
           <li>
             <div class="list">
               <h4 class="list-heading">Ricing</h4>
-              <p class="list-content">Customizing my Arch linux installation to look cool</p>
+              <p class="list-content">Customizing my Arch linux installation to look cool.</p>
             </div>
           </li>
           <li>
@@ -123,7 +143,7 @@
 
       <section id=goals class="section">
         <h3 id="goals-header" class="section-heading">Goals</h3>
-        <ol class="section-content list-decimal">
+        <ol class="section-content list-decimal list-top">
           <li>
             <div class="list">
               <h4 class="list-heading">Web Developer</h4>
@@ -203,7 +223,7 @@
 
         <section id="gallery" class="section">
           <h3 id="gallery-header"class="section-heading">Gallery</h3>
-          <ul class="section-content list-disc">
+          <ul class="section-content list-disc list-top">
             <li>
               <div class="list">
                 <div class="gallery-item-heading">
