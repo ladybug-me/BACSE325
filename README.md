@@ -2,9 +2,9 @@
 
 **Rajveer Singh** - 25BCE2461
 
-## Live Experience [![Website](https://img.shields.io/badge/Website-Live-27272a?style=flat&labelColor=09090b&logo=githubpages&logoColor=f4f4f5)](https://ladybug-me.github.io/BACSE325)
+## Live Experience [![Website](https://img.shields.io/badge/Website-Live-27272a?style=flat&labelColor=09090b&logo=githubpages&logoColor=f4f4f5)](https://full-stack-ashy-two.vercel.app/)
 
-All projects are deployed via GitHub Pages and can be accessed through [Navigator](https://ladybug-me.github.io/BACSE325)
+All projects are deployed via Vercel and can be accessed through [Navigator](https://full-stack-ashy-two.vercel.app/)
 
 ## Project Files
 
