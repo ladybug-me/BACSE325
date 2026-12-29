@@ -1,7 +1,7 @@
 export const projects = [{
     id: 1,
     label: "Profile Page",
-    link: ""
+    link: "/Lab1/index.html"
 },{
     id: 2,
     label: "--",
