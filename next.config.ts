@@ -6,6 +6,11 @@ const nextConfig: NextConfig = {
   basePath: "/BACSE325",
   // cacheComponents: true,
   // partialPrefetching: true,
+  
+  images: {
+    unoptimized: true,
+  },
+  
   agentRules: false,
   turbopack: {
     rules: {
