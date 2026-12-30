@@ -39,3 +39,34 @@ export const projects = [{
     label: "--",
     link: ""
 }];
+
+export const wallpapers = [{
+    id: 1,
+    name: "forest",
+    ext: "png",
+    high: "",
+    surface: "",
+    bg: ""
+},{
+    id: 2,
+    name: "moon",
+    ext: "png",
+    high: "",
+    surface: "",
+    bg: ""
+},{
+    id: 3,
+    name: "mountain",
+    ext: "png",
+    high: "",
+    surface: "",
+    bg: ""
+},{
+    id: 4,
+    name: "night",
+    ext: "png",
+    high: "",
+    surface: "",
+    bg: ""
+},{
+}]

@@ -1,3 +1,8 @@
+
+function delay(time : number) {
+    // sleep timer
+}
+
 interface LinkProps {
     label: string;
     link: string;
@@ -13,4 +18,4 @@ function Link({label, link} : LinkProps) {
     )
 }
 
-export {Link}
+export {Link, delay}

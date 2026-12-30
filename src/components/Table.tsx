@@ -25,7 +25,7 @@ function TEntery({label, link}: TEnteryProps) {
 function Thead() {
     return (
         <thead>
-                <tr className="border-b border-high">
+            <tr className="border-b border-high">
                 <th className="p-3 border-r border-high" scope="col">LAB</th>
                 <th className="" scope="col">NAME</th>
             </tr>

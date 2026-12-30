@@ -3,16 +3,20 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --high: #5BC6F3;
+  --surface: #152947;
+  --bg: #040F20;
 }
+
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
-  --color-high: #5BC6F3;
-  --color-surface: #152947;
-  --color-bg: #040F20;
+  --color-high: var(--high);
+  --color-surface: var(--surface);
+  --color-bg: var(--bg);
 }
 
 @media (prefers-color-scheme: dark) {

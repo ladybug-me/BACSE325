@@ -10,7 +10,7 @@ All projects are deployed via Vercel and can be accessed through [Navigator](htt
 
 | Lab | Project |
 | --- | --- |
-| 1 | [Profile Page](/public/Lab1/) |
+| 1 | [Profile Page](/public/labs/Lab1/) |
 
 ## License
 

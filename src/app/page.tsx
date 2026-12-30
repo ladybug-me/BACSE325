@@ -1,6 +1,8 @@
 import Hero from "@/components/HeroSection";
 import Table from "@/components/Table";
 import Section from "@/components/Section";
+import "@/services/Background";
+
 
 export default function HOME() {
     return (
